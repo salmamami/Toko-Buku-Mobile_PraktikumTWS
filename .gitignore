@@ -14,6 +14,10 @@
 /.zed
 /auth.json
 /node_modules
+/mobile/node_modules
+/mobile/.expo
+/mobile/dist
+/mobile/web-build
 /public/build
 /public/fonts-manifest.dev.json
 /public/hot
@@ -21,6 +25,8 @@
 /storage/*.key
 /storage/pail
 /vendor
+/.postman
+/public/demo/toko-buku-mobile
 _ide_helper.php
 Homestead.json
 Homestead.yaml
