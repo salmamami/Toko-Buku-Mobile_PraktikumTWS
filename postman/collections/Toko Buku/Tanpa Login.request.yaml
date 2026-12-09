@@ -1,0 +1,5 @@
+$kind: http-request
+description: ""
+url: "{{base_url}}/reports/sales"
+method: GET
+order: 7000

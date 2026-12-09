@@ -1,0 +1,18 @@
+$kind: http-request
+description: ""
+url: "{{base_url}}/login"
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: json
+  content: '{"email": "budi@toko.test", "password": "password"}'
+scripts:
+  - type: afterResponse
+    code: "if (pm.response.code === 200) {\r
+
+      \    pm.environment.set(\"token\", pm.response.json().token);\r
+
+      }"
+    language: text/javascript
+order: 2000

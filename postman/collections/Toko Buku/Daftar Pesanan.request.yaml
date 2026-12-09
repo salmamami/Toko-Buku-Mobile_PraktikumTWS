@@ -1,0 +1,11 @@
+$kind: http-request
+description: ""
+url: "{{base_url}}/orders"
+method: GET
+headers:
+  Accept: application/json
+auth:
+  type: inherit
+  credentials:
+    id: 974fc86f-7bd4-4e4b-adc7-7ba197ebde68
+order: 6000

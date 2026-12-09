@@ -1,0 +1,12 @@
+$kind: http-request
+description: ""
+url: "{{base_url}}/orders"
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: json
+  content: "{\"book_id\": 3, \"quantity\": 1}\r
+
+    \r\n"
+order: 5000

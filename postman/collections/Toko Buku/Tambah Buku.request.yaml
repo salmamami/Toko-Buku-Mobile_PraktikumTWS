@@ -1,0 +1,12 @@
+$kind: http-request
+description: ""
+url: "{{base_url}}/books"
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: json
+  content: "{\"category_id\": 1, \"title\": \"Negeri 5 Menara\", \"author\": \"A. Fuadi\", \"price\": 95000, \"stock\": 10}\r
+
+    \r\n"
+order: 4000
