@@ -16,6 +16,7 @@ class BookResource extends JsonResource
             'price' => $this->price,
             'stock' => $this->stock,
             'description' => $this->description,
+            'cover_url' => $this->cover ? '/storage/'.$this->cover : null,
             'isbn' => $this->isbn, // <-- tambahkan ini
             'category' => $this->whenLoaded('category', fn () => [
                 'id' => $this->category->id,

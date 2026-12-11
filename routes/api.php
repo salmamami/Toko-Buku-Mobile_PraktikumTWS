@@ -22,11 +22,13 @@ Route::middleware('auth:sanctum')->group(function () {
     Route::get('/orders', [OrderController::class, 'index']);
     Route::post('/orders', [OrderController::class, 'store']);
     Route::get('/orders/{order}', [OrderController::class, 'show']);
+    Route::post('/orders/{order}/cancel', [OrderController::class, 'cancel']);
 
     // Khusus admin
     Route::middleware('admin')->group(function () {
         Route::apiResource('categories', CategoryController::class)->except(['index']);
         Route::apiResource('books', BookController::class)->except(['index', 'show']);
+        Route::post('/books/{book}/cover', [BookController::class, 'uploadCover']);
         Route::patch('/orders/{order}/status', [OrderController::class, 'updateStatus']);
         Route::get('/reports/sales', [ReportController::class, 'sales']);
     });
